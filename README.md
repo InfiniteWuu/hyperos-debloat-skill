@@ -20,7 +20,7 @@ Shizuku 这条路也走不通 —— 系统拦截了 `grantRuntimePermission`，
 ## 安装
 
 ```bash
-git clone https://github.com/SolarisObserver/hyperos-debloat-skill.git \
+git clone https://github.com/InfiniteWuu/hyperos-debloat-skill.git \
   ~/.workbuddy/skills/xiaomi-hyperos-debloat
 ```
 
