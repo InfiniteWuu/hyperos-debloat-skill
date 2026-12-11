@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+
+# 运行时缓存（adb / 临时 dex）
+.debloat_cache/
+*.zip
+
+__pycache__/
+*.pyc
